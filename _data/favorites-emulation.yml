@@ -92,6 +92,8 @@
     url: https://eden-emu.dev/
   - name: Hydra - Switch (C++)
     url: https://github.com/SamoZ256/hydra
+  - name: Lichii - Switch 2 (C++)
+    url: https://github.com/zortos293/lichii
   - name: Panda3DS - 3DS (C++)
     url: https://github.com/wheremyfoodat/Panda3DS
   - name: Azahar - 3DS (C++)

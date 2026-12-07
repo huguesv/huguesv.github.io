@@ -83,6 +83,8 @@
     url: https://archive.org/details/@genexo
   - name: illyadumps (Redump)
     url: https://archive.org/details/@illyadumps
+  - name: bikerspade (Redump)
+    url: https://archive.org/details/@bikerspade
 
 - name: Users (Inactive)
   items:
@@ -280,6 +282,8 @@
     url: https://archive.org/details/@paulhagstrom
   - name: telev78
     url: https://archive.org/details/@telev78
+  - name: moofaday
+    url: https://archive.org/details/moofaday
 
 - name: Flux Images
   items:
@@ -413,6 +417,8 @@
     url: https://archive.org/details/Jesse_Treasures_2019_06
   - name: Atari ST IPF/SCP Flux Stream
     url: https://archive.org/details/stream-ipf
+  - name: ECNeilson woz
+    url: https://archive.org/details/ECNeilson
 
 - name: Consoles (Active)
   items:

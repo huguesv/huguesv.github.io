@@ -149,6 +149,8 @@
     url: https://www.cyclosm.org/#map=14/47.6974/-122.1766/cyclosm
   - name: Interim Computer Museum
     url: https://icm.museum/
+  - name: Kraken Practice
+    url: https://www.krakencommunityiceplex.com/kraken/practice-viewing/
 
 - name: California
   items:
@@ -612,3 +614,14 @@
   - name: Cancer Road to Recovery
     url: https://www.cancer.org/involved/volunteer/road-to-recovery.html
     
+- name: Autoenergie
+  items:
+  - name: Autoenergie
+    url: https://www.autoenergie.com/
+  - name: Geotab
+    url: https://www.geotab.com/
+
+- name: Nessia
+  items:
+  - name: Nessia
+    url: https://nessia.ca/

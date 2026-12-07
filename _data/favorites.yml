@@ -144,6 +144,8 @@
     url: https://www.dekudeals.com/switch-2-physical-games
   - name: Microsoft Company Store
     url: https://store.ecompanystore.com/microsoft
+  - name: Craigslist
+    url: https://craigslist.org/
 
 - name: Digital Stores
   items:

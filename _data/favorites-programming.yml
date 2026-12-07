@@ -48,6 +48,8 @@
     url: https://git-scm.com/downloads
   - name: codalus
     url: https://github.com/stavroskasidis/codalus-ide
+  - name: OpenIDEA
+    url: https://openidea.sh/
 
 - name: Visual Studio Extensions
   items:
@@ -596,6 +598,8 @@
     url: https://devblogs.microsoft.com/ifdef-windows/build-native-windows-apps-with-ai-agents-for-winui-and-windows-app-sdk/
   - name: WinUI Tray Apps
     url: https://tray-land.github.io/tray-tober.github.io/
+  - name: WinUI To Do
+    url: https://github.com/Dvaderfun/wintodo
 
 - name: C Libraries
   items:
