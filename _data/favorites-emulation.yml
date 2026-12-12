@@ -73,8 +73,10 @@
     url: https://github.com/TomHarte/CLK
   - name: Open Emu (for Mac Only)
     url: http://openemu.sourceforge.net/
-  - name: jsmoo (JavaScript)
+  - name: jsmoo by raddad772 (JavaScript)
     url: https://github.com/raddad772/jsmoo
+  - name: emusyne by raddad772 (C++)
+    url: https://github.com/raddad772/emusyne
 
 - name: Consoles
   items:

@@ -1356,6 +1356,8 @@
     url: https://github.com/fdehau/tui-rs
   - name: VS2017 Rust Extension
     url: https://github.com/ZoeyR/rls-vs2017
+  - name: gpui
+    url: https://github.com/zed-industries/gpui
 
 - name: Programming Go
   items:

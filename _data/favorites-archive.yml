@@ -208,6 +208,8 @@
     url: https://archive.org/details/20231202_20231202_0059
   - name: Term24 (Microsoft)
     url: https://archive.org/details/@term24
+  - name: Fan Made Sierra SCI Patches
+    url: https://archive.org/search?query=creator%3A%22Proton+Power%22
 
 - name: Computers (Inactive)
   items:
