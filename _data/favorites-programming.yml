@@ -50,6 +50,8 @@
     url: https://github.com/stavroskasidis/codalus-ide
   - name: OpenIDEA
     url: https://openidea.sh/
+  - name: Passenger
+    url: https://github.com/Zaneris/passenger
 
 - name: Visual Studio Extensions
   items:
