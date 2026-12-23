@@ -564,6 +564,8 @@
 
 - name: WinUI
   items:
+  - name: WinUI GitHub
+    url: https://github.com/microsoft/microsoft-ui-XAML
   - name: WinUI-Gallery
     url: https://github.com/microsoft/winui-gallery
   - name: microsoft-ui-reactor
