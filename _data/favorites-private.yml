@@ -211,10 +211,10 @@
     url: https://libgen.li/index.php
   - name: PDF Drive
     url: https://www.pdfdrive.com/
-  - name: Silo.pub
-    url: https://silo.pub/
-  - name: Anna's Archive
-    url: https://annas-archive.pk/
+  - name: Sci-Hub
+    url: https://www.sci-hub.pub/
+  - name: HathiTrust Digital Library
+    url: https://www.hathitrust.org/
   - name: ForCoder
     url: https://forcoder.net/
 
