@@ -104,6 +104,8 @@
     url: https://www.ninlive.com/
   - name: nin.com
     url: https://www.nin.com/
+  - name: Tool Drive Project
+    url: https://tooldriveproject.net/
   - name: VGMdb (Music of Visual Arts and Games)
     url: https://vgmdb.net/  
   - name: Discogs
@@ -563,6 +565,10 @@
     url: https://teenage.engineering/
   - name: mt32-pi
     url: https://github.com/dwhinham/mt32-pi
+  - name: M-Wave FM-1 at Walmart
+    url: https://www.walmart.com/ip/Portable-FM-Synthesizer-Keyboard-27-Key-6-Operator-Synth-32-Algorithms-128-Presets-Bluetooth-USB-MIDI-16-Step-Sequencer-Arpeggiator-Effects-Built-In/21005907562
+  - name: The Firmware Hub
+    url: https://thefirmwarehub.com/
 
 - name: MIDI Hardware Articles
   items:

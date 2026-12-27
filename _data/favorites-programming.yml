@@ -884,6 +884,22 @@
   - name: Windows MIDI Services
     url: https://microsoft.github.io/MIDI/
 
+- name: Retro - PSP
+  items:
+  - name: PSPDev (SDK)
+    url: https://pspdev.github.io/
+
+- name: Retro - GBA
+  items:
+  - name: GBAdev
+    url: https://gbadev.net/
+  - name: Awesome GBA Dev
+    url: https://github.com/gbadev-org/awesome-gbadev
+  - name: devkitPro (GBA)
+    url: https://github.com/devkitPro/libgba
+  - name: Butano
+    url: https://github.com/gvaliente/butano
+
 - name: Retro - Apple II
   items:
   - name: Apple II graphics

@@ -63,6 +63,8 @@
     url: https://github.com/amrohan/termix
   - name: NKit v2
     url: https://github.com/Nanook/NKit/wiki
+  - name: Compact Disc Archive
+    url: https://github.com/stormy-waters-2021/compact-disc-archive
 
 - name: Download Tools
   items:
