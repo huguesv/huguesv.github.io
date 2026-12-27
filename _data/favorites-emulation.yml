@@ -102,9 +102,9 @@
     url: https://github.com/azahar-emu/azahar
   - name: Azahar Plus - 3DS (C++)
     url: https://github.com/AzaharPlus/AzaharPlus
-  - name: 3Beans (C++)
+  - name: 3Beans - 3DS (C++)
     url: https://github.com/Hydr8gon/3Beans
-  - name: MelonDS
+  - name: MelonDS - DS (C++)
     url: https://github.com/melonDS-emu/melonDS
   - name: ShadPS4 - PS4 (C++)
     url: https://github.com/shadps4-emu/shadPS4
