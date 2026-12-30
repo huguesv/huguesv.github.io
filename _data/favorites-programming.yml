@@ -370,6 +370,8 @@
     url: https://github.com/Sergio0694/PolySharp
   - name: InjectorPP.Net
     url: https://github.com/microsoft/injectorppfordotnet
+  - name: MarkitDown
+    url: https://github.com/managedcode/markitdown
 
 - name: .NET Multimedia Libraries
   items:
