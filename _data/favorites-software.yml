@@ -239,6 +239,8 @@
     url: https://www.winhanced.com/
   - name: Flac Verifier
     url: https://github.com/FraysKosher/flac-verifier
+  - name: Arke File Explorer
+    url: https://github.com/Koimsurai/Arke
 
 - name: Video Editing
   items:
